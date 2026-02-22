@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Docker/Data
+grafana_data/
+postgres_data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
